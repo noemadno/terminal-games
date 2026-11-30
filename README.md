@@ -12,10 +12,9 @@ This project is created to practice Python programming, improve problem-solving 
 | ✂️ Rock Paper Scissors | Play Rock Paper Scissors against the computer. |
 | ❌ Tic Tac Toe | Play Tic Tac Toe against the computer. |
 
-## 🛠️ Built With
+## ⚙️ Requirements
 
-- Python 3
-- Standard Python Libraries
+- Python 3.10 or higher
 
 ## 🚀 Getting Started
 
